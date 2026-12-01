@@ -11,7 +11,7 @@ Full conversion of the Adrika Marketing Launchpad from React/Vite to Angular 19.
 - **Angular Animations** for page transitions
 
 ## Development
-
+ 
 ```bash
 npm install
 npm start
